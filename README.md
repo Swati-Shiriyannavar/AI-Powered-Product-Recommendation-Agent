@@ -1,16 +1,12 @@
-# AI Product Recommendation Agent
+# AI powered Product Recommendation Agent
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/77c568ce-f3fa-425e-b206-f5c523410a41" />
 
-[![AI Product Recommendation Agent](https://apify.com/actor-badge?actor=matymar/ai-product-recommendation-agent)](https://apify.com/matymar/ai-product-recommendation-agent)
 
-The AI Product Recommendation agent enables you to get product recommendations using just a simple prompt.
-It will automatically suggest products matching your criteria and it will also consider reviews of those products to give you the best possible options.
+AI Product Recommendation Agent is an intelligent, agent-driven system that delivers highly relevant product recommendations from a single natural-language prompt. Users simply describe what they’re looking for, and the agent autonomously analyzes intent, applies filtering criteria, evaluates real product reviews, and ranks the best options—all without requiring manual configuration or structured inputs.
+
+By combining agentic reasoning, review-aware ranking, and contextual understanding, the system ensures recommendations are not only relevant but also high-quality and trustworthy. The agent handles the entire workflow end-to-end, from query interpretation to final recommendation generation, providing a seamless and intuitive product discovery experience.
 
 You only need to provide a query about the product you're looking for and the Agent takes care of the rest!
-
-## Development
-
-If you are interested in the development check out the [GitHub Repository](https://github.com/apify-projects/ai-product-recommendation-agent.git).
-Feel free to contribute!
 
 ## Examples
 
